@@ -1,9 +1,9 @@
-// Creates the Outwards Labs application form in your Google account.
+// Creates the Outward Labs application form in your Google account.
 // 1. Open https://script.google.com and start a new project.
 // 2. Replace the code with this file, then press Run and approve access.
 // 3. Open the log and copy the "Link for applicants".
 function createApplicationForm() {
-  const form = FormApp.create('Apply to Outwards Labs');
+  const form = FormApp.create('Apply to Outward Labs');
   form.setDescription('Tell us who you are and what you would like to work on. ' +
     'We use this information only to review your application.');
 
